@@ -58,14 +58,16 @@ Voir aussi les planches de tests qui trainent dans le makerlab.
 
 <details>
 <summary>Voir le tableau</summary>
-|nom        |vitesse    |puissance(%)   |nb passage|
-|---        |---        |---            |---|
-|découpes   |300        |60             |4|
-|           |300        |80             |3|
-|lignes     |3000       |40             |4|
-|           |3000       |40             |3|
-|           |3000       |60             |2|
-|           |1000       |40             |1|
+
+| nom        | vitesse     | puissance(%)    | nb passage|
+| :---:      | :---        | :---            | :--- |
+| découpes   | 300         | 60              | 4 |
+|            | 300         | 80              | 3 |
+| lignes     | 3000        | 40              | 4 |
+|            | 3000        | 40              | 3 |
+|            | 3000        | 60              | 2 |
+|            | 1000        | 40              | 1 |
+
 </details>
 
 #### Toute les possibilités
@@ -80,14 +82,16 @@ Voir aussi les planches de tests qui trainent dans le makerlab.
 
 <details>
 <summary>Voir le tableau</summary>
-|nom        |vitesse    |puissance(%)   |nb passage|
-|---        |---        |---            |---|
-|découpes   |300        |60             |4|
-|           |300        |80             |3|
-|lignes     |300        |60             |2|
-|           |300        |50             |3|
-|           |600        |70             |4|
-|           |1000       |40             |1|
+
+| nom       |vitesse    |puissance(%)   |nb passage|
+| :---:     | :---      | :---          | :---|
+| découpes  | 300       | 60            | 4 |
+|           | 300       | 80            | 3 |
+| lignes    | 300       | 60            | 2 |
+|           | 300       | 50            | 3 |
+|           | 600       | 70            | 4 |
+|           | 1000      | 40            | 1 |
+
 </details>
 
 #### Toute les possibilités
