@@ -8,3 +8,7 @@ Deux possibilités :
 ## Utilisaton
 - Branche le cable USB de la découpeuse laser sur ton ordinateur.
 - Normalement, *LightBurn* détectera la découpeuse laser. Si ce n'est pas le cas, éteinds et rallume la machine et/ou débranche le câble USB-A. Si le problème persiste, teste avec un autre ordinateur.
+<details>
+<summary>Détails</summary>
+<img src="image/detecter_laser.png" alt="Trouver une découpeuse laser" width="600">
+</details>
