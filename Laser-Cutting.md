@@ -11,32 +11,41 @@ Deux possibilités :
 ## Utilisaton
 - Branche le cable USB de la découpeuse laser sur ton ordinateur.
 - Normalement, *LightBurn* détectera la découpeuse laser. Si ce n'est pas le cas, éteinds et rallume la machine et/ou débranche le câble USB-A. Si le problème persiste, teste avec un autre ordinateur.
+
 <details>
 <summary>Détails</summary>
-<img src="image/detecter_laser.png" alt="Trouver une découpeuse laser" width="600">
+<img src="image/detecter_laser.png" alt="Trouver une découpeuse laser" width="800">
 </details>
+
 - Le laser doit automatiquement se placer en bas à gauche, dans la console tape `g92 x0 y0 z0` pour remettre les axes à zero. Sans cette commande, le laser ne sera pas centré correctement et se déplacera au delà des limites physiques de la machine.
 - Place ta planche sur la surface de travail.
 - Dans la section `Déplacer`, dirige le laser pour le positionner à ta convenance. Le bouton `home` permet de positionner le laser en `0,0,0`.
+
 <details>
 <summary>Détails</summary>
-<img src="image/deplacer_laser.png" alt="Section Déplacer" width="500">
+<img src="image/deplacer_laser.png" alt="Section Déplacer" width="750">
 </details>
+
 - Descends le laser (via `Lightburn` ou les molettes de la machines) jusqu'à ce que le cache rouge effleure la cale transparente puis enlève la cale.
 - Gère tes calques (d'abord dessiner , puis découper).
+
 <details>
 <summary>Détails</summary>
-<img src="image/opti_decoupe.png" alt="Gestion des calques" width="600">
+<img src="image/opti_decoupe.png" alt="Gestion des calques" width="800">
 </details>
-- Avec le bouton `Cadrer`, tu peux vérifier si ta zone de découpe est bien mise. Dans les options d'optimisation, il est possible de changer l'ordre des coupes. (Voir la section dédiées dans [Fonctionnalité utile](#Fonctionnalité-utile)
+
+- Avec le bouton `Cadrer`, tu peux vérifier si ta zone de découpe est bien mise. Dans les options d'optimisation, il est possible de changer l'ordre des coupes. (Voir la section dédiées dans [Fonctionnalité utile](https://github.com/ddolbecke/makerlab/wiki/Laser-Cutting#fonctionnalit%C3%A9s-utiles)
+
 <details>
 <summary>Détails</summary>
-<img src="image/cadrage.png" alt="Cadrage" width="500">
+<img src="image/cadrage.png" alt="Cadrage" width="750">
 </details>
+
 - Si tout est bon, tu peux démarrer la découpe.
+
 <details>
 <summary>Détails</summary>
-<img src="image/demarrer.png" alt="Cadrage" width="500">
+<img src="image/demarrer.png" alt="Cadrage" width="750">
 </details>
 
 ## Paramètres d'utilisation
@@ -46,6 +55,7 @@ Voir aussi les planches de tests qui trainent dans le makerlab.
 
 ### Bois 4mm
 #### Recommandations
+
 <details>
 <summary>Voir le tableau</summary>
 |nom        |vitesse    |puissance(%)   |nb passage|
@@ -59,13 +69,15 @@ Voir aussi les planches de tests qui trainent dans le makerlab.
 </details>
 
 #### Toute les possibilités
+
 <details>
 <summary>Détails</summary>
-<img src="image/metrique4mm.jpg" alt="Métrique 4mm" width="500">
+<img src="image/metrique4mm.jpg" alt="Métrique 4mm" width="750">
 </details>
 
 ### Bois 3mm
 #### Recommandations
+
 <details>
 <summary>Voir le tableau</summary>
 |nom        |vitesse    |puissance(%)   |nb passage|
@@ -79,15 +91,17 @@ Voir aussi les planches de tests qui trainent dans le makerlab.
 </details>
 
 #### Toute les possibilités
+
 <details>
 <summary>Détails</summary>
-<img src="image/metrique3mm.jpg" alt="Métrique 3mm" width="500">
+<img src="image/metrique3mm.jpg" alt="Métrique 3mm" width="750">
 </details>
 
 #### Remplissage
+
 <details>
 <summary>Détails</summary>
-<img src="image/remplissage.jpg" alt="Remplissage" width="500">
+<img src="image/remplissage.jpg" alt="Remplissage" width="750">
 </details>
 
 ## Fonctionnalités utiles
