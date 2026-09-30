@@ -34,7 +34,7 @@ Deux possibilités :
 <img src="image/opti_decoupe.png" alt="Gestion des calques" width="800">
 </details>
 
-- Avec le bouton `Cadrer`, tu peux vérifier si ta zone de découpe est bien mise. Dans les options d'optimisation, il est possible de changer l'ordre des coupes. (Voir la section dédiées dans [Fonctionnalité utile](https://github.com/ddolbecke/makerlab/wiki/Laser-Cutting#fonctionnalit%C3%A9s-utiles)
+- Avec le bouton `Cadrer`, tu peux vérifier si ta zone de découpe est bien mise. Dans les options d'optimisation, il est possible de changer l'ordre des coupes. (Voir la section dédiées dans [Fonctionnalité utile](https://github.com/ddolbecke/makerlab/wiki/Laser-Cutting#fonctionnalit%C3%A9s-utiles))
 
 <details>
 <summary>Détails</summary>
