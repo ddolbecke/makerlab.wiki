@@ -105,8 +105,8 @@ Dans la partie `Placer des composants`, pour les résistances, il faut changer l
 
 Mettez la largeur de piste à 12 mil. Ensuite, reliez vos différents composants selon les lignes jaunes.
 
-[!WARNING]
-Il ne faut pas que les routes s'entrecroisent.
+>[!WARNING]
+>Il ne faut pas que les routes s'entrecroisent.
 
 4.Ajouter dossier pcb-gcode master.
 
