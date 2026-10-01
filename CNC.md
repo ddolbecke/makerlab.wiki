@@ -209,8 +209,8 @@ Certains packages nécessitent une ancienne version de Python (Version antérieu
 3. Drill :
 
 - Pour les fichiers Drill, cliquer sur `Generate Drill Files...`
-- cocher `PTH` and `NPTH` in single file
-- Generate
+- Cocher `PTH` and `NPTH` in single file
+- `Generate`
 
 ### CAM (pcb2gcode)
 #### Installation de pcb2gcodeGUI
@@ -289,7 +289,7 @@ Chaque sous-dossier (`projet1`, `projet2`, ...) doit contenir les fichiers Gerbe
 `pcb2gcode_config.json` doit contenir au minimum :
 
 - `pcb2gcode_exe`: chemin vers l'exécutable
-- parametres: dictionnaire d'options (ex. `zsafe`, `zwork`, `zcut`, `cutter-diameter`, `drill-feed`, `metric`, `vectorial`, `voronoi`, `zero-start`, ...).
+- Parametres: dictionnaire d'options (ex. `zsafe`, `zwork`, `zcut`, `cutter-diameter`, `drill-feed`, `metric`, `vectorial`, `voronoi`, `zero-start`, ...).
 
 Utilisez l'option 2 du menu pour modifier et sauvegarder ces paramètres.
 
@@ -329,7 +329,7 @@ Les fichiers générés se trouvent dans `[projet]/output/` (dont `cuts.ngc` et 
 <details>
 <summary>Voir Image</summary>
 
-<img src="image/homeALL.png" alt="Bouton homeALL" width="800">
+<img src="image/homeAll.png" alt="Bouton homeALL" width="800">
 
 </details>
 
@@ -355,7 +355,7 @@ Les fichiers générés se trouvent dans `[projet]/output/` (dont `cuts.ngc` et 
 <details>
 <summary>Voir Image</summary>
 
-<img src="image/palpeur.jpg" alt="Photo du palpeur" width="800">
+<img src="image/palpeur.png" alt="Photo du palpeur" width="800">
 
 </details>
 
@@ -370,8 +370,8 @@ Les fichiers générés se trouvent dans `[projet]/output/` (dont `cuts.ngc` et 
 
 14. Dans la fenêtre qui s’ouvre :
 
-- sélectionner le palpeur utilisé
-- indiquer une taille de 0 mm dans notre cas (si un autre type de palpeur est utilisé, entrer la valeur la plus précise possible, *par exemple:* 0,01 mm).
+- Sélectionner le palpeur utilisé
+- Indiquer une taille de 0 mm dans notre cas (si un autre type de palpeur est utilisé, entrer la valeur la plus précise possible, *par exemple:* 0,01 mm).
 
 15. Valider la procédure.
 >[!NOTE]
@@ -405,36 +405,30 @@ Les fichiers générés se trouvent dans `[projet]/output/` (dont `cuts.ngc` et 
 21. Lancer l’usinage.
 
 22. Une fois la gravure terminée :
-- ouvrir la porte
-- changer d’outil
-    - pour les routes (0,1mm diamètre):
-
+- Ouvrir la porte
+- Changer d’outil
+    - Pour les routes (0,1mm diamètre):
 <details>
 <summary>Voir Image</summary>
 
 <img src="image/routes.jpg" alt="Photo de l'outil pour les routes" width="800">
 
 </details>
-
-    - pour le perçage (1mm diamètre):
-
+    - Pour le perçage (1mm diamètre):
 <details>
 <summary>Voir Image</summary>
 
 <img src="image/percage.jpg" alt="Photo de l'outil pour le perçage" width="800">
 
 </details>
-
-    - pour la découpe (3mm diamètre):
-
+    - Pour la découpe (3mm diamètre):
 <details>
 <summary>Voir Image</summary>
 
 <img src="image/decoupe.jpg" alt="Photo de l'outil pour le découpage" width="800">
 
 </details>
-
-- procéder au perçage (même opération que pour la gravure mais pas le même outil)
+- Procéder au perçage (même opération que pour la gravure mais pas le même outil)
 
 23. Pour découper le PCB, entrer dans la console du G-code
 
