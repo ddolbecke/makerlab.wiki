@@ -130,7 +130,7 @@ Si dessous, se trouvent les configurations recommandées pour la CNC du makerlab
 <img src="image/gcode_option.png" alt="Option gcode" width="800">
 </details>
 
-Pour plus d'explications, il faut se référer à la doc de Victor Grand-Jean.
+Pour plus d'explications, il faut se référer à la [documentation de Victor Grand-Jean](./documentationVictorGRANDJEAN.pdf).
 
 6. Emplacement fichier.
 
